@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta agrícola-tecnológica: verde alfalfa, tierra, blanco y verde neón de acento */
+  --color-alfalfa-50: #f2f8ed;
+  --color-alfalfa-100: #e0eed3;
+  --color-alfalfa-200: #c2ddac;
+  --color-alfalfa-300: #9dc87e;
+  --color-alfalfa-400: #7cb257;
+  --color-alfalfa-500: #5c9636;
+  --color-alfalfa-600: #477729;
+  --color-alfalfa-700: #385e21;
+  --color-alfalfa-800: #2c4a1c;
+  --color-alfalfa-900: #1f3414;
+  --color-alfalfa-950: #12200c;
+
+  --color-earth-50: #faf6f1;
+  --color-earth-100: #f0e6d8;
+  --color-earth-200: #e0c9ac;
+  --color-earth-300: #cda87c;
+  --color-earth-400: #b8895a;
+  --color-earth-500: #a06f42;
+  --color-earth-600: #815736;
+  --color-earth-700: #66432c;
+  --color-earth-800: #4d3223;
+  --color-earth-900: #38251a;
+
+  --color-neon-400: #aef03e;
+  --color-neon-500: #8fe000;
+  --color-neon-600: #72b800;
+
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+
+  --animate-fade-up: fade-up 0.7s ease-out both;
+  --animate-pulse-slow: pulse-slow 2.4s ease-in-out infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes pulse-slow {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.55;
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color-scheme: light;
+  background-color: #fff;
+}
+
+::selection {
+  background-color: var(--color-alfalfa-300);
+  color: var(--color-alfalfa-950);
+}
